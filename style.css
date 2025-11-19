@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single+Ink:wght@100..900&display=swap');
+
+body {
+  background: radial-gradient(circle at center, #f0f0f0 20%, #d9e4f5 100%);
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 50px;
+}
+
+.arcade {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid #333;
+  margin: 20px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #222;
+  cursor: pointer;
+  position: relative;
+  background: radial-gradient(circle at 30% 30%, #ff9999, #ff4444);
+  box-shadow: inset -6px -6px 10px rgba(255, 255, 255, 0.5),
+              inset 6px 6px 12px rgba(0, 0, 0, 0.3),
+              0 6px 15px rgba(0, 0, 0, 0.5);
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+/* efecto al presionar */
+.arcade:active {
+  transform: translateY(4px);
+  box-shadow: inset 2px 2px 5px rgba(0,0,0,0.4),
+              inset -2px -2px 5px rgba(255,255,255,0.5),
+              0 2px 5px rgba(0,0,0,0.4);
+}
+
+/* Colores arcade más claros */
+.arcade:nth-child(3n+1) {
+  background: radial-gradient(circle at 30% 30%, #ffcccc, #ff6666); /* rojo claro */
+}
+
+.arcade:nth-child(3n+2) {
+  background: radial-gradient(circle at 30% 30%, #b6ffb6, #44dd44); /* verde claro */
+}
+
+.arcade:nth-child(3n) {
+  background: radial-gradient(circle at 30% 30%, #b6d4ff, #4488ff); /* azul claro */
+}
+
+.arcade:nth-child(4n) {
+  background: radial-gradient(circle at 30% 30%, #fff6b6, #ffe066); /* amarillo claro */
+}
